@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+	<meta charset="UTF-8">
+	<title>jimmy遊戲區</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<script src="https://cdn.jsdelivr.net/npm/admin-lte@3.2/dist/js/adminlte.min.js"></script>
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/admin-lte@3.2/dist/css/adminlte.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+    <style>
+        body {
+            background-color: rgba(242, 242, 242, 0.996078431372549);
+        }
+        .nav_bg {
+            background-color: #3498db;
+            height: 50px;
+        }
+
+        .fixed-box {
+          position: fixed;
+          bottom: 0px;
+          right: 0px;
+          z-index: 999; /* 確保在最上層 */
+        }
+
+        .icheck-primary input[type="checkbox"] {
+          transform: scale(1.8);
+          margin-right: 5px;
+        }
+    </style>
+</head>
+
+<body>
+  <div class="position-relative d-inline-block mb-3">
+    <img style="width:100%; height:auto;" src="resource/lobby_bg.png">
+    <div class="position-absolute top-50 start-50 translate-middle text-white fw-bold fs-4 text-shadow">
+      <h1 style="white-space: nowrap;">Jimmy的小遊戲區</h1>
+    </div>
+  </div>
+
+  
+
+    <div class="container-fluid">
+        <div class="row">          
+          <div class="col-md-12 col-sm-12 col-12">
+            <div class="info-box d-flex flex-column align-items-center text-center bg-secondary text-white p-3 rounded">
+              <span class="h1">簡介</span>
+              <p>這是一個小小遊戲區，希望大家可以玩得開心</p>
+            <button class="btn btn-primary mt-3" onclick="scrollToFooter()">開發者聯絡資訊</button>
+            </div>
+          </div>
+          
+          <div class="col-md-6 col-sm-12 col-12" onclick="window.location.href='https://jimmytes.github.io/2048/'" style="cursor: pointer;">
+            <div class="info-box d-flex flex-column align-items-center text-center">
+              <img src="resource/2048.png" style="width: 100%; height: auto;">
+              <div class="info-box-content mt-2" style="white-space: normal; overflow: visible; text-overflow: unset;">
+                <span style="word-break: break-word;">
+                  2048
+                </span>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-sm-12 col-12" onclick="window.location.href='https://jimmytes.github.io/backgammon/'" style="cursor: pointer;">
+            <div class="info-box d-flex flex-column align-items-center text-center">
+              <img src="resource/backgammon.png" style="width: 100%; height: auto;">
+              <div class="info-box-content mt-2" style="white-space: normal; overflow: visible; text-overflow: unset;">
+                <span style="word-break: break-word;">
+                  backgammon
+                </span>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-sm-12 col-12" onclick="window.location.href='https://jimmytes.github.io/bombGame/'" style="cursor: pointer;">
+            <div class="info-box d-flex flex-column align-items-center text-center">
+              <img src="resource/bomb.png" style="width: 100%; height: auto;">
+              <div class="info-box-content mt-2" style="white-space: normal; overflow: visible; text-overflow: unset;">
+                <span style="word-break: break-word;">
+                  bomb
+                </span>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-sm-12 col-12" onclick="window.location.href='https://jimmytes.github.io/brickGame/'" style="cursor: pointer;">
+            <div class="info-box d-flex flex-column align-items-center text-center">
+              <img src="resource/brick.png" style="width: 100%; height: auto;">
+              <div class="info-box-content mt-2" style="white-space: normal; overflow: visible; text-overflow: unset;">
+                <span style="word-break: break-word;">
+                  brick
+                </span>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-sm-12 col-12" onclick="window.location.href='https://jimmytes.github.io/MarblesGame/'" style="cursor: pointer;">
+            <div class="info-box d-flex flex-column align-items-center text-center">
+              <img src="resource/marbles.png" style="width: 100%; height: auto;">
+              <div class="info-box-content mt-2" style="white-space: normal; overflow: visible; text-overflow: unset;">
+                <span style="word-break: break-word;">
+                  marbles
+                </span>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-sm-12 col-12" onclick="window.location.href='https://jimmytes.github.io/Sudoku/'" style="cursor: pointer;">
+            <div class="info-box d-flex flex-column align-items-center text-center">
+              <img src="resource/sudoku.png" style="width: 100%; height: auto;">
+              <div class="info-box-content mt-2" style="white-space: normal; overflow: visible; text-overflow: unset;">
+                <span style="word-break: break-word;">
+                  sudoku
+                </span>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-sm-12 col-12" onclick="window.location.href='https://jimmytes.github.io/watermelonGame/'" style="cursor: pointer;">
+            <div class="info-box d-flex flex-column align-items-center text-center">
+              <img src="resource/watermelon.png" style="width: 100%; height: auto;">
+              <div class="info-box-content mt-2" style="white-space: normal; overflow: visible; text-overflow: unset;">
+                <span style="word-break: break-word;">
+                  watermelon
+                </span>
+              </div>
+            </div>
+          </div>
+          
+        </div>
+        
+        <h5 class="mb-2">合作請洽</h5>
+        <div class="row mb-5">
+          <div class="col-md-6 col-sm-6 col-12">
+            <div class="info-box shadow-none">
+              <span class="info-box-icon bg-info"><i class="far fa-envelope"></i></span>
+
+              <div class="info-box-content">
+                <span class="info-box-text">信箱</span>
+                <span class="info-box-number">jimmy01456931@gmail.com</span>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-sm-6 col-12">
+            <div class="info-box shadow-sm">
+              <span class="info-box-icon bg-success"><i class="fas fa-phone"></i></span>
+
+              <div class="info-box-content">
+                <span class="info-box-text">電話</span>
+                <span class="info-box-number">0973195234</span>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-sm-6 col-12">
+            <div class="info-box shadow">
+              <span class="info-box-icon bg-warning"><i class="fas fa-shopping-cart"></i></span>
+
+              <div class="info-box-content">
+                <span class="info-box-text">蝦皮賣場</span>
+                <a href="https://tw.shp.ee/AhZGTgv">https://tw.shp.ee/AhZGTgv</a>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-sm-6 col-12">
+            <div class="info-box shadow-lg">
+              <span class="info-box-icon bg-danger"><i class="fab fa-line"></i></span>
+
+              <div class="info-box-content">
+                <span class="info-box-text">Line</span>
+                <span class="info-box-number">ID : 0973195234</span>
+              </div>
+            </div>
+          </div>
+          <button class="fixed-box btn btn-secondary mt-3" onclick="scrollToTop()">回到頂部</button>
+
+        </div>
+        
+    </div>
+
+    <script>
+      var self = this;
+      function scrollToFooter() {
+        window.scrollTo({
+          top: document.body.scrollHeight,
+          behavior: 'smooth'
+        });
+      }
+
+      function scrollToTop() {
+        window.scrollTo({
+          top: 0,
+          behavior: 'smooth'
+        });
+      }
+
+    
+    </script>
+    
+</body>
+
+</html>
